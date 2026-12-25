@@ -1,5 +1,3 @@
-﻿# 🚀 AI Resume Analyzer & Job Recommendation System
-
 # 🚀 AI Resume Analyzer & Job Recommendation System
 
 ## 📌 Project Overview
